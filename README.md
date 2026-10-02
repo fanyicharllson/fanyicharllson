@@ -8,7 +8,7 @@
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-charlseempire.tech-00ADD8?style=for-the-badge)](https://fanyicharllson.charlseempire.tech/)
+[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-charlseempire.tech-00ADD8?style=for-the-badge)](https://fanyicharllson.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fanyi-charllson-ab19492b8/)
 [![Email](https://img.shields.io/badge/Gmail-fanyicharllson1@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fanyicharllson1@gmail.com)
 
