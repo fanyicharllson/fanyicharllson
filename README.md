@@ -1,7 +1,7 @@
 <!-- Hand-built animated SVG: assets/hero.svg -->
-<img src="./assets/hero.svg" width="100%" alt="The Emperor: Fanyi Charllson Fanyi, Software Architect" />
+<img src="https://raw.githubusercontent.com/fanyicharllson/fanyicharllson/main/assets/hero.svg?v=3" width="100%" alt="The Emperor: Fanyi Charllson Fanyi, Software Architect" />
 
-<img src="./assets/pipeline.svg" width="100%" alt="Request lifecycle: client, gateway, services, event bus, data" />
+<img src="https://raw.githubusercontent.com/fanyicharllson/fanyicharllson/main/assets/pipeline.svg?v=3" width="100%" alt="Request lifecycle: client, gateway, services, event bus, data" />
 
 <div align="center">
 
@@ -36,7 +36,7 @@ now:         predictive traffic shaping (Autops) · a Medumba compiler (Medu) ·
 
 ### 🛰️ The system map
 
-<img src="./assets/system-map.svg" width="100%" alt="System map of my projects" />
+<img src="https://raw.githubusercontent.com/fanyicharllson/fanyicharllson/main/assets/system-map.svg?v=3" width="100%" alt="System map of my projects" />
 
 ### 🏗️ Featured systems
 
