@@ -1,5 +1,5 @@
 <!-- Hand-built animated SVG: assets/hero.svg -->
-<img src="./assets/hero.svg" width="100%" alt="Fanyi Charllson, Software Architect" />
+<img src="./assets/hero.svg" width="100%" alt="The Emperor: Fanyi Charllson Fanyi, Software Architect" />
 
 <img src="./assets/pipeline.svg" width="100%" alt="Request lifecycle: client, gateway, services, event bus, data" />
 

@@ -71,10 +71,15 @@
         <circle class="pulse" cx="20" cy="85" r="5" fill="#22C55E"/>
         <text x="34" y="90" font-size="14" fill="#BFEFFF" font-family="Consolas, 'Courier New', monospace">status: shipping systems</text>
       </g>
-      <text class="rise2" x="0" y="168" font-size="62" font-weight="800" fill="url(#name)" letter-spacing="-1">Fanyi Charllson</text>
+      <text class="rise2" x="0" y="168" font-size="62" font-weight="800" fill="url(#name)" letter-spacing="-1">The Emperor</text>
+      <g transform="translate(388 92) rotate(14)"><g class="rise2" filter="url(#glow)">
+        <path d="M0 22 L3 4 L11 13 L17 0 L23 13 L31 4 L34 22 Z" fill="#FCD34D" stroke="#F59E0B" stroke-width="1.2" stroke-linejoin="round"/>
+        <rect x="0" y="23" width="34" height="5" rx="1.5" fill="#F59E0B"/>
+        <circle cx="3" cy="4" r="2.2" fill="#FDE68A"/><circle cx="17" cy="0" r="2.4" fill="#FDE68A"/><circle cx="31" cy="4" r="2.2" fill="#FDE68A"/>
+      </g></g>
       <g class="rise3">
         <text x="2" y="210" font-size="22" fill="#CBD5E1" font-weight="500">Software Architect <tspan fill="#00ADD8">·</tspan> CTO-minded Builder</text>
-        <text x="2" y="244" font-size="16" fill="#94A3B8">Founder @ CharlseEmpire Tech <tspan fill="#00ADD8">·</tspan> Yaoundé, Cameroon</text>
+        <text x="2" y="244" font-size="16" fill="#94A3B8"><tspan fill="#E2E8F0" font-weight="600">Fanyi Charllson Fanyi</tspan> <tspan fill="#00ADD8">·</tspan> Founder @ CharlseEmpire Tech <tspan fill="#00ADD8">·</tspan> Yaoundé</text>
         <g transform="translate(2 276)" font-size="13" font-family="Consolas, 'Courier New', monospace">
           <rect width="56" height="26" rx="6" fill="#00ADD8" fill-opacity="0.14"/><text x="28" y="17" text-anchor="middle" fill="#7FE3FF">Go</text>
           <rect x="64" width="76" height="26" rx="6" fill="#A78BFA" fill-opacity="0.16"/><text x="102" y="17" text-anchor="middle" fill="#C4B5FD">Kotlin</text>
