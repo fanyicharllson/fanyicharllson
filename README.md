@@ -218,7 +218,10 @@ flowchart LR
 
 **🤝 Open to:** architecture reviews · backend and mobile contracts · startup CTO / founding-engineer roles · collaborations on African tech
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/fanyicharllson)
+### 🤝 Building something serious? Let's talk architecture.
+
+[![Email me](https://img.shields.io/badge/Email-Start%20a%20conversation-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fanyicharllson1@gmail.com?subject=Let%27s%20build%20something)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let%27s%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fanyi-charllson-ab19492b8/)
 
 *"Great systems are architected, not assembled."*
 
