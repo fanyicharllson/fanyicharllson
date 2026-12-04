@@ -216,7 +216,7 @@ flowchart LR
 
 <div align="center">
 
-**🤝 Open to:** architecture reviews · backend and mobile contracts · startup CTO / founding-engineer roles · collaborations on African tech
+**🎯 Open to:** architecture reviews · backend and mobile contracts · startup CTO / founding-engineer roles · collaborations on African tech
 
 ### 🤝 Building something serious? Let's talk architecture.
 
