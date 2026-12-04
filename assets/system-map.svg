@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#0A2350"/><stop offset="0.6" stop-color="#060F24"/><stop offset="1" stop-color="#040812"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7FE3FF"/><stop offset="0.6" stop-color="#00ADD8"/><stop offset="1" stop-color="#0B3D91"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="big" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="18"/></filter>
+    <clipPath id="frame"><rect width="1200" height="560" rx="22"/></clipPath>
+    <style>
+      .flow { stroke-dasharray: 5 9; animation: flow 1.4s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      .spin { animation: spin 40s linear infinite; transform-origin: 600px 280px; }
+      .spinr { animation: spin 26s linear infinite reverse; transform-origin: 600px 280px; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: 1; } 50% { transform: scale(2); opacity: 0.2; } }
+      .breathe { animation: breathe 4s ease-in-out infinite; transform-origin: 600px 280px; }
+      @keyframes breathe { 0%,100% { transform: scale(1); opacity: 0.55; } 50% { transform: scale(1.15); opacity: 0.9; } }
+      .pop { animation: pop 0.8s ease-out both; }
+      @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
+      .star { animation: tw 3s ease-in-out infinite; }
+      @keyframes tw { 50% { opacity: 0.15; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="560" fill="url(#bg)"/>
+    <circle class="star" style="animation-delay:0.00s" cx="0" cy="0" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.37s" cx="137" cy="89" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.74s" cx="274" cy="178" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.11s" cx="411" cy="267" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.48s" cx="548" cy="356" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.85s" cx="685" cy="445" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.22s" cx="822" cy="534" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.59s" cx="959" cy="63" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.96s" cx="1096" cy="152" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.33s" cx="33" cy="241" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.70s" cx="170" cy="330" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.07s" cx="307" cy="419" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.44s" cx="444" cy="508" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.81s" cx="581" cy="37" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.18s" cx="718" cy="126" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.55s" cx="855" cy="215" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.92s" cx="992" cy="304" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.29s" cx="1129" cy="393" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.66s" cx="66" cy="482" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.03s" cx="203" cy="11" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.40s" cx="340" cy="100" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.77s" cx="477" cy="189" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.14s" cx="614" cy="278" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.51s" cx="751" cy="367" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.88s" cx="888" cy="456" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.25s" cx="1025" cy="545" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.62s" cx="1162" cy="74" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.99s" cx="99" cy="163" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.36s" cx="236" cy="252" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.73s" cx="373" cy="341" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.10s" cx="510" cy="430" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.47s" cx="647" cy="519" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.84s" cx="784" cy="48" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.21s" cx="921" cy="137" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.58s" cx="1058" cy="226" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.95s" cx="1195" cy="315" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.32s" cx="132" cy="404" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.69s" cx="269" cy="493" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.06s" cx="406" cy="22" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.43s" cx="543" cy="111" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.80s" cx="680" cy="200" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.17s" cx="817" cy="289" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.54s" cx="954" cy="378" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.91s" cx="1091" cy="467" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.28s" cx="28" cy="556" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.65s" cx="165" cy="85" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.02s" cx="302" cy="174" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.39s" cx="439" cy="263" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.76s" cx="576" cy="352" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.13s" cx="713" cy="441" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.50s" cx="850" cy="530" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.87s" cx="987" cy="59" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.24s" cx="1124" cy="148" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.61s" cx="61" cy="237" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.98s" cx="198" cy="326" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.35s" cx="335" cy="415" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.72s" cx="472" cy="504" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.09s" cx="609" cy="33" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.46s" cx="746" cy="122" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.83s" cx="883" cy="211" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.20s" cx="1020" cy="300" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.57s" cx="1157" cy="389" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.94s" cx="94" cy="478" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.31s" cx="231" cy="7" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:2.68s" cx="368" cy="96" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.05s" cx="505" cy="185" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.42s" cx="642" cy="274" r="0.6" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:0.79s" cx="779" cy="363" r="1.0" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.16s" cx="916" cy="452" r="1.4" fill="#BFEFFF" opacity="0.6"/><circle class="star" style="animation-delay:1.53s" cx="1053" cy="541" r="0.6" fill="#BFEFFF" opacity="0.6"/>
+    <text x="40" y="48" font-size="13" fill="#64748B" font-family="Consolas, 'Courier New', monospace" letter-spacing="2">SYSTEM MAP · CHARLSEEMPIRE TECH</text>
+    <text x="1160" y="48" font-size="13" fill="#22C55E" text-anchor="end" font-family="Consolas, 'Courier New', monospace">● 8 systems online</text>
+    <ellipse class="spin" cx="600" cy="280" rx="430" ry="190" fill="none" stroke="#1E3A5F" stroke-dasharray="2 8"/>
+    <ellipse class="spinr" cx="600" cy="280" rx="237" ry="105" fill="none" stroke="#1E3A5F" stroke-dasharray="1 6"/>
+    <path id="e0" d="M600 280 Q640 185 600 90" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.6" class="flow"/><path id="e1" d="M600 280 Q780 241 904 146" fill="none" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1.6" class="flow"/><path id="e2" d="M600 280 Q815 320 1030 280" fill="none" stroke="#F43F5E" stroke-opacity="0.45" stroke-width="1.6" class="flow"/><path id="e3" d="M600 280 Q724 375 904 414" fill="none" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.6" class="flow"/><path id="e4" d="M600 280 Q560 375 600 470" fill="none" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.6" class="flow"/><path id="e5" d="M600 280 Q420 319 296 414" fill="none" stroke="#7FE3FF" stroke-opacity="0.45" stroke-width="1.6" class="flow"/><path id="e6" d="M600 280 Q385 240 170 280" fill="none" stroke="#C084FC" stroke-opacity="0.45" stroke-width="1.6" class="flow"/><path id="e7" d="M600 280 Q476 185 296 146" fill="none" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1.6" class="flow"/>
+    <circle r="3.5" fill="#38BDF8" filter="url(#glow)"><animateMotion dur="2.6s" begin="0.00s" repeatCount="indefinite"><mpath href="#e0"/></animateMotion></circle><circle r="3.5" fill="#22C55E" filter="url(#glow)"><animateMotion dur="3.3s" begin="0.35s" repeatCount="indefinite"><mpath href="#e1"/></animateMotion></circle><circle r="3.5" fill="#F43F5E" filter="url(#glow)"><animateMotion dur="4.0s" begin="0.70s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle><circle r="3.5" fill="#A78BFA" filter="url(#glow)"><animateMotion dur="2.6s" begin="1.05s" repeatCount="indefinite"><mpath href="#e3"/></animateMotion></circle><circle r="3.5" fill="#F59E0B" filter="url(#glow)"><animateMotion dur="3.3s" begin="1.40s" repeatCount="indefinite"><mpath href="#e4"/></animateMotion></circle><circle r="3.5" fill="#7FE3FF" filter="url(#glow)"><animateMotion dur="4.0s" begin="1.75s" repeatCount="indefinite"><mpath href="#e5"/></animateMotion></circle><circle r="3.5" fill="#C084FC" filter="url(#glow)"><animateMotion dur="2.6s" begin="2.10s" repeatCount="indefinite"><mpath href="#e6"/></animateMotion></circle><circle r="3.5" fill="#FB923C" filter="url(#glow)"><animateMotion dur="3.3s" begin="2.45s" repeatCount="indefinite"><mpath href="#e7"/></animateMotion></circle>
+    <circle class="breathe" cx="600" cy="280" r="60" fill="#00ADD8" filter="url(#big)"/>
+    <circle cx="600" cy="280" r="46" fill="url(#core)" stroke="#BFEFFF" stroke-opacity="0.6"/>
+    <text x="600" y="278" text-anchor="middle" font-size="17" font-weight="800" fill="#04101F">FANYI</text>
+    <text x="600" y="296" text-anchor="middle" font-size="10" font-weight="700" fill="#04101F" letter-spacing="1.5">ARCHITECT</text>
+    <g transform="translate(502 54)" class="pop" style="animation-delay:0.00s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#38BDF8"/><circle cx="18" cy="20" r="5" fill="#38BDF8" class="pulse" style="animation-delay:0.0s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">EduPay360</text>
+  <text x="18" y="44" font-size="12" fill="#38BDF8">multi-tenant school SaaS</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">Java 21 · Spring · Redis</text>
+</g><g transform="translate(806 110)" class="pop" style="animation-delay:0.15s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#22C55E" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#22C55E"/><circle cx="18" cy="20" r="5" fill="#22C55E" class="pulse" style="animation-delay:0.3s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">Autops</text>
+  <text x="18" y="44" font-size="12" fill="#22C55E">predictive gateway</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">Go · SRE</text>
+</g><g transform="translate(932 244)" class="pop" style="animation-delay:0.30s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#F43F5E" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#F43F5E"/><circle cx="18" cy="20" r="5" fill="#F43F5E" class="pulse" style="animation-delay:0.6s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">OmniMed AI</text>
+  <text x="18" y="44" font-size="12" fill="#F43F5E">diagnostic platform</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">Go · RabbitMQ · gRPC</text>
+</g><g transform="translate(806 378)" class="pop" style="animation-delay:0.45s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#A78BFA" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#A78BFA"/><circle cx="18" cy="20" r="5" fill="#A78BFA" class="pulse" style="animation-delay:0.9s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">PhonkDrift</text>
+  <text x="18" y="44" font-size="12" fill="#A78BFA">music streaming</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">Go · gRPC · events</text>
+</g><g transform="translate(502 434)" class="pop" style="animation-delay:0.60s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#F59E0B" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#F59E0B"/><circle cx="18" cy="20" r="5" fill="#F59E0B" class="pulse" style="animation-delay:1.2s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">TransitPro</text>
+  <text x="18" y="44" font-size="12" fill="#F59E0B">bus agency ERP</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">escrow · fleet · QR</text>
+</g><g transform="translate(198 378)" class="pop" style="animation-delay:0.75s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#7FE3FF" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#7FE3FF"/><circle cx="18" cy="20" r="5" fill="#7FE3FF" class="pulse" style="animation-delay:1.5s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">Medu</text>
+  <text x="18" y="44" font-size="12" fill="#7FE3FF">Medumba compiler</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">Python · grammars</text>
+</g><g transform="translate(72 244)" class="pop" style="animation-delay:0.90s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#C084FC" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#C084FC"/><circle cx="18" cy="20" r="5" fill="#C084FC" class="pulse" style="animation-delay:1.8s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">ICTU-Ex</text>
+  <text x="18" y="44" font-size="12" fill="#C084FC">event-driven market</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">Kotlin · Kafka · K8s</text>
+</g><g transform="translate(198 110)" class="pop" style="animation-delay:1.05s">
+  <rect width="196" height="72" rx="12" fill="#0B1220" stroke="#FB923C" stroke-opacity="0.7"/>
+  <circle cx="18" cy="20" r="5" fill="#FB923C"/><circle cx="18" cy="20" r="5" fill="#FB923C" class="pulse" style="animation-delay:2.1s"/>
+  <text x="32" y="25" font-size="16" font-weight="700" fill="#F1F5F9">AskICT</text>
+  <text x="18" y="44" font-size="12" fill="#FB923C">RAG assistant</text>
+  <text x="18" y="62" font-size="11.5" fill="#94A3B8" font-family="Consolas, 'Courier New', monospace">LLMs · vector search</text>
+</g>
+    <text x="600" y="540" text-anchor="middle" font-size="12" fill="#475569" font-family="Consolas, 'Courier New', monospace">every node is a production-minded system · details below ↓</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="559" rx="22" fill="none" stroke="#1E3A5F"/>
+</svg>
