@@ -1,6 +1,8 @@
 <!-- Hand-built animated SVG: assets/hero.svg -->
 <img src="./assets/hero.svg" width="100%" alt="Fanyi Charllson, Software Architect" />
 
+<img src="./assets/pipeline.svg" width="100%" alt="Request lifecycle: client, gateway, services, event bus, data" />
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00ADD8&center=true&vCenter=true&width=720&lines=I+design+systems+before+I+write+code.;Go+%E2%80%A2+gRPC+%E2%80%A2+Event-driven+microservices;Kotlin+%2F+Spring+Boot+%E2%80%A2+Kafka+%E2%80%A2+Kubernetes;Multi-tenant+SaaS+%E2%80%A2+Java+21+%E2%80%A2+Spring+Boot+%E2%80%A2+Redis;Founder+%40+CharlseEmpire+Tech" alt="What I do" />
@@ -171,10 +173,9 @@ flowchart LR
 <div align="center">
 
 <!-- Generated daily by .github/workflows/metrics.yml, stored in this repo, so it never breaks -->
-<!-- Enable once the METRICS_TOKEN secret exists:
 <img src="https://raw.githubusercontent.com/fanyicharllson/fanyicharllson/output/metrics.svg" alt="GitHub metrics" />
+
 <br/><br/>
--->
 
 <img src="https://streak-stats.demolab.com/?user=fanyicharllson&theme=tokyonight&hide_border=true&background=0D1117&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8" alt="Contribution streak" />
 
