@@ -171,9 +171,10 @@ flowchart LR
 <div align="center">
 
 <!-- Generated daily by .github/workflows/metrics.yml, stored in this repo, so it never breaks -->
+<!-- Enable once the METRICS_TOKEN secret exists:
 <img src="https://raw.githubusercontent.com/fanyicharllson/fanyicharllson/output/metrics.svg" alt="GitHub metrics" />
-
 <br/><br/>
+-->
 
 <img src="https://streak-stats.demolab.com/?user=fanyicharllson&theme=tokyonight&hide_border=true&background=0D1117&ring=00ADD8&fire=00ADD8&currStreakLabel=00ADD8" alt="Contribution streak" />
 
