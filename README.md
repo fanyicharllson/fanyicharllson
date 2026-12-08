@@ -204,12 +204,12 @@ flowchart LR
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#197](https://github.com/sas-bergson/Distributed-Waste-Management-System/issues/197#issuecomment-7468729097) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-2. ❌ Closed PR [#4](https://github.com/fanyicharllson/transitpro/pull/4) in [fanyicharllson/transitpro](https://github.com/fanyicharllson/transitpro)
-3. 🗣 Commented on [#4](https://github.com/fanyicharllson/transitpro/pull/4#issuecomment-7467425355) in [fanyicharllson/transitpro](https://github.com/fanyicharllson/transitpro)
-4. 🗣 Commented on [#97](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/97#issuecomment-7466940391) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-5. 🗣 Commented on [#161](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/161#issuecomment-7466939499) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-6. 🗣 Commented on [#95](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/95#issuecomment-7466938502) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+1. ℹ️ Reopened PR [#11](https://github.com/fanyicharllson/transitpro/pull/11) in [fanyicharllson/transitpro](https://github.com/fanyicharllson/transitpro)
+2. ❌ Closed PR [#11](https://github.com/fanyicharllson/transitpro/pull/11) in [fanyicharllson/transitpro](https://github.com/fanyicharllson/transitpro)
+3. 🗣 Commented on [#197](https://github.com/sas-bergson/Distributed-Waste-Management-System/issues/197#issuecomment-7468729097) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+4. ❌ Closed PR [#4](https://github.com/fanyicharllson/transitpro/pull/4) in [fanyicharllson/transitpro](https://github.com/fanyicharllson/transitpro)
+5. 🗣 Commented on [#4](https://github.com/fanyicharllson/transitpro/pull/4#issuecomment-7467425355) in [fanyicharllson/transitpro](https://github.com/fanyicharllson/transitpro)
+6. 🗣 Commented on [#97](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/97#issuecomment-7466940391) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
 <!--END_SECTION:activity-->
 
 ---
