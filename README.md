@@ -204,12 +204,12 @@ flowchart LR
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#178](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/178#issuecomment-7679911674) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-2. 🗣 Commented on [#137](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/137#issuecomment-7679005034) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-3. 🗣 Commented on [#95](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/95#issuecomment-7679004136) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-4. 🗣 Commented on [#206](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/206#issuecomment-7662813417) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-5. 🗣 Commented on [#95](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/95#issuecomment-7557592170) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
-6. 🗣 Commented on [#137](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/137#issuecomment-7519291980) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+1. 🗣 Commented on [#205](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/205#issuecomment-7828815745) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+2. 🗣 Commented on [#178](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/178#issuecomment-7828331968) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+3. 🗣 Commented on [#178](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/178#issuecomment-7679911674) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+4. 🗣 Commented on [#137](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/137#issuecomment-7679005034) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+5. 🗣 Commented on [#95](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/95#issuecomment-7679004136) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
+6. 🗣 Commented on [#206](https://github.com/sas-bergson/Distributed-Waste-Management-System/pull/206#issuecomment-7662813417) in [sas-bergson/Distributed-Waste-Management-System](https://github.com/sas-bergson/Distributed-Waste-Management-System)
 <!--END_SECTION:activity-->
 
 ---
